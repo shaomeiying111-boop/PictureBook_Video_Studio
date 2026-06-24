@@ -1,0 +1,1207 @@
+[
+  {
+    "view": "projects",
+    "label": "项目列表",
+    "viewportId": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "header": "项目列表",
+    "activeNav": "项目列表",
+    "scroll": {
+      "documentWidth": 1440,
+      "viewportWidth": 1440,
+      "documentHeight": 900,
+      "viewportHeight": 900
+    },
+    "issueCount": 0,
+    "issues": [],
+    "screenshot": "desktop-projects.png"
+  },
+  {
+    "view": "overview",
+    "label": "项目概览",
+    "viewportId": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "header": "山楂树绘本视频",
+    "activeNav": "项目概览",
+    "scroll": {
+      "documentWidth": 1440,
+      "viewportWidth": 1440,
+      "documentHeight": 1188,
+      "viewportHeight": 900
+    },
+    "issueCount": 3,
+    "issues": [
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "blocker-row",
+        "detail": "rate_review 审看 17 个片段 Mock 生成已完成，需要选择可采用版本。 片段审看 高度 132px，可能发生换行或密度过高"
+      },
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "blocker-row",
+        "detail": "hub 确认 8 个一致性候选 跨页主体和风格候选需要用户确认后再进入真实生成。 一致性资产 高度 132px，可能发生换行或密度过高"
+      },
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "blocker-row",
+        "detail": "download 导出前通过片段 Track 导出只读取审看通过的 Clip。 成片导出 高度 112px，可能发生换行或密度过高"
+      }
+    ],
+    "screenshot": "desktop-overview.png"
+  },
+  {
+    "view": "importAnalysis",
+    "label": "导入分析",
+    "viewportId": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "header": "绘本素材包解析确认",
+    "activeNav": "项目列表",
+    "scroll": {
+      "documentWidth": 1440,
+      "viewportWidth": 1440,
+      "documentHeight": 3810,
+      "viewportHeight": 900
+    },
+    "issueCount": 0,
+    "issues": [],
+    "screenshot": "desktop-importAnalysis.png"
+  },
+  {
+    "view": "assets",
+    "label": "项目素材",
+    "viewportId": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "header": "项目素材库",
+    "activeNav": "项目素材",
+    "scroll": {
+      "documentWidth": 1440,
+      "viewportWidth": 1440,
+      "documentHeight": 1465,
+      "viewportHeight": 900
+    },
+    "issueCount": 4,
+    "issues": [
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "asset-lane",
+        "detail": "image 图片素材 首帧图和图生视频主参考图 必需 8 个文件 高度 82px，可能发生换行或密度过高"
+      },
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "asset-lane",
+        "detail": "graphic_eq 旁白音频 已绑定场景，可作为旁白和时长参考 必需 8 个文件 高度 82px，可能发生换行或密度过高"
+      },
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "asset-lane",
+        "detail": "article 脚本文本 content.json 中的旁白文本和语义来源 必需 8 条文本 高度 98px，可能发生换行或密度过高"
+      },
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "asset-lane",
+        "detail": "account_tree 一致性候选 主体、角色、风格和道具候选 约束 6 个引用 高度 98px，可能发生换行或密度过高"
+      }
+    ],
+    "screenshot": "desktop-assets.png"
+  },
+  {
+    "view": "consistency",
+    "label": "一致性资产",
+    "viewportId": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "header": "项目资产与全局资产",
+    "activeNav": "一致性资产",
+    "scroll": {
+      "documentWidth": 1440,
+      "viewportWidth": 1440,
+      "documentHeight": 1739,
+      "viewportHeight": 900
+    },
+    "issueCount": 9,
+    "issues": [
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "consistency-type selected",
+        "detail": "attribution 角色 / 主体 6 个项目资产 高度 68px，可能发生换行或密度过高"
+      },
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "consistency-type ",
+        "detail": "landscape 场景 / 地点 0 个项目资产 高度 68px，可能发生换行或密度过高"
+      },
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "consistency-type ",
+        "detail": "palette 风格 1 个项目资产 高度 68px，可能发生换行或密度过高"
+      },
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "consistency-type ",
+        "detail": "category 道具 0 个项目资产 高度 68px，可能发生换行或密度过高"
+      },
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "consistency-type ",
+        "detail": "rule 约束规则 1 个项目资产 高度 68px，可能发生换行或密度过高"
+      },
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "consistency-asset-row selected",
+        "detail": "山楂树 9 个场景中出现，等待用户确认是否作为一致性资产。 角色 / 主体 候选 9 个场景 Harness 候选 高度 149px，可能发生换行或密度过高"
+      },
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "consistency-asset-row ",
+        "detail": "Hawthorn 9 个场景中出现，等待用户确认是否作为一致性资产。 角色 / 主体 候选 9 个场景 Harness 候选 高度 148px，可能发生换行或密度过高"
+      },
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "consistency-asset-row ",
+        "detail": "山楂果 9 个场景中出现，等待用户确认是否作为一致性资产。 角色 / 主体 候选 9 个场景 Harness 候选 高度 149px，可能发生换行或密度过高"
+      },
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "consistency-asset-row ",
+        "detail": "红松鼠果果 6 个场景中出现，等待用户确认是否作为一致性资产。 角色 / 主体 候选 6 个场景 Harness 候选 高度 149px，可能发生换行或密度过高"
+      }
+    ],
+    "screenshot": "desktop-consistency.png"
+  },
+  {
+    "view": "storyboard",
+    "label": "分镜脚本",
+    "viewportId": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "header": "山楂树绘本视频",
+    "activeNav": "分镜脚本",
+    "scroll": {
+      "documentWidth": 1440,
+      "viewportWidth": 1440,
+      "documentHeight": 1826,
+      "viewportHeight": 900
+    },
+    "issueCount": 6,
+    "issues": [
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "scene-workflow-row active",
+        "detail": "场景 01 · 冰糖葫芦从哪里来 讲清冰糖葫芦从哪里来，并保持本页植物科普信息准确。 主体介绍 已确认 待审看 8秒 高度 86px，可能发生换行或密度过高"
+      },
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "scene-workflow-row ",
+        "detail": "场景 02 · 北方耐寒环境 讲清北方耐寒环境，并保持本页植物科普信息准确。 细节特写 已确认 待审看 8秒 高度 86px，可能发生换行或密度过高"
+      },
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "scene-workflow-row ",
+        "detail": "场景 03 · 枝条小刺与叶片结构 讲清枝条小刺与叶片结构，并保持本页植物科普信息准确。 细节特写 已确认 待审看 8秒 高度 86px，可能发生换行或密度过高"
+      },
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "scene-workflow-row ",
+        "detail": "场景 04 · 春天开花与授粉 讲清春天开花与授粉，并保持本页植物科普信息准确。 细节特写 已确认 待审看 8秒 高度 86px，可能发生换行或密度过高"
+      },
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "scene-workflow-row ",
+        "detail": "场景 05 · 果实成熟变红 讲清果实成熟变红，并保持本页植物科普信息准确。 细节特写 已确认 待审看 8秒 高度 86px，可能发生换行或密度过高"
+      },
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "scene-workflow-row ",
+        "detail": "场景 06 · 山楂果皮孔 讲清山楂果皮孔，并保持本页植物科普信息准确。 细节特写 已确认 待审看 8秒 高度 86px，可能发生换行或密度过高"
+      }
+    ],
+    "screenshot": "desktop-storyboard.png"
+  },
+  {
+    "view": "templateRules",
+    "label": "Prompt 规则",
+    "viewportId": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "header": "提示词模板与分镜类型",
+    "activeNav": "Prompt 规则",
+    "scroll": {
+      "documentWidth": 1440,
+      "viewportWidth": 1440,
+      "documentHeight": 1260,
+      "viewportHeight": 900
+    },
+    "issueCount": 8,
+    "issues": [
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "template-package selected",
+        "detail": "auto_stories 绘本视频化模板 科普 + 故事双轨道 已启用 高度 92px，可能发生换行或密度过高"
+      },
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "template-package ",
+        "detail": "school 课程视频模板 课程段落、知识讲解、练习回顾 占位 高度 87px，可能发生换行或密度过高"
+      },
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "template-package ",
+        "detail": "inventory_2 商品视频模板 卖点、使用场景、对比展示 占位 高度 87px，可能发生换行或密度过高"
+      },
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "rule-type-card ",
+        "detail": "主体介绍 介绍恐龙、动物、物体或知识主体。 已启用 6-8 秒 3 个场景 高度 118px，可能发生换行或密度过高"
+      },
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "rule-type-card selected",
+        "detail": "结构观察 观察身体结构、物体细节、化石纹理等。 已启用 6-8 秒 2 个场景 高度 132px，可能发生换行或密度过高"
+      },
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "rule-type-card ",
+        "detail": "过程演示 展示一个动作、变化或科学过程。 已启用 8-10 秒 1 个场景 高度 118px，可能发生换行或密度过高"
+      },
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "rule-type-card ",
+        "detail": "对比解释 对比大小、速度、形状、位置或数量。 草稿 6-8 秒 0 个场景 高度 118px，可能发生换行或密度过高"
+      },
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "rule-type-card ",
+        "detail": "总结回顾 章节结尾或知识点回顾。 已启用 5-7 秒 1 个场景 高度 118px，可能发生换行或密度过高"
+      }
+    ],
+    "screenshot": "desktop-templateRules.png"
+  },
+  {
+    "view": "generation",
+    "label": "生成队列",
+    "viewportId": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "header": "AI 视频任务",
+    "activeNav": "生成队列",
+    "scroll": {
+      "documentWidth": 1440,
+      "viewportWidth": 1440,
+      "documentHeight": 1969,
+      "viewportHeight": 900
+    },
+    "issueCount": 0,
+    "issues": [],
+    "screenshot": "desktop-generation.png"
+  },
+  {
+    "view": "review",
+    "label": "片段审看",
+    "viewportId": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "header": "轻量审看决策",
+    "activeNav": "片段审看",
+    "scroll": {
+      "documentWidth": 1440,
+      "viewportWidth": 1440,
+      "documentHeight": 1753,
+      "viewportHeight": 900
+    },
+    "issueCount": 0,
+    "issues": [],
+    "screenshot": "desktop-review.png"
+  },
+  {
+    "view": "export",
+    "label": "成片导出",
+    "viewportId": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "header": "渲染最终轨道视频",
+    "activeNav": "成片导出",
+    "scroll": {
+      "documentWidth": 1440,
+      "viewportWidth": 1440,
+      "documentHeight": 900,
+      "viewportHeight": 900
+    },
+    "issueCount": 0,
+    "issues": [],
+    "screenshot": "desktop-export.png"
+  },
+  {
+    "view": "settings",
+    "label": "模型设置",
+    "viewportId": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "header": "模型与生成默认值",
+    "activeNav": "模型设置",
+    "scroll": {
+      "documentWidth": 1440,
+      "viewportWidth": 1440,
+      "documentHeight": 2084,
+      "viewportHeight": 900
+    },
+    "issueCount": 3,
+    "issues": [
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "model-option selected",
+        "detail": "Wan 2.7 I2V 默认图生视频模型 高度 92px，可能发生换行或密度过高"
+      },
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "model-option warning",
+        "detail": "豆包 Seedance 4.5 待核实接口地址与模型 ID 高度 92px，可能发生换行或密度过高"
+      },
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "model-option",
+        "detail": "模拟视频服务 开发测试，不消耗额度 高度 92px，可能发生换行或密度过高"
+      }
+    ],
+    "screenshot": "desktop-settings.png"
+  },
+  {
+    "view": "projects",
+    "label": "项目列表",
+    "viewportId": "laptop",
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    },
+    "header": "项目列表",
+    "activeNav": "项目列表",
+    "scroll": {
+      "documentWidth": 1280,
+      "viewportWidth": 1280,
+      "documentHeight": 800,
+      "viewportHeight": 800
+    },
+    "issueCount": 0,
+    "issues": [],
+    "screenshot": "laptop-projects.png"
+  },
+  {
+    "view": "overview",
+    "label": "项目概览",
+    "viewportId": "laptop",
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    },
+    "header": "山楂树绘本视频",
+    "activeNav": "项目概览",
+    "scroll": {
+      "documentWidth": 1280,
+      "viewportWidth": 1280,
+      "documentHeight": 1225,
+      "viewportHeight": 800
+    },
+    "issueCount": 3,
+    "issues": [
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "blocker-row",
+        "detail": "rate_review 审看 17 个片段 Mock 生成已完成，需要选择可采用版本。 片段审看 高度 132px，可能发生换行或密度过高"
+      },
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "blocker-row",
+        "detail": "hub 确认 8 个一致性候选 跨页主体和风格候选需要用户确认后再进入真实生成。 一致性资产 高度 132px，可能发生换行或密度过高"
+      },
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "blocker-row",
+        "detail": "download 导出前通过片段 Track 导出只读取审看通过的 Clip。 成片导出 高度 112px，可能发生换行或密度过高"
+      }
+    ],
+    "screenshot": "laptop-overview.png"
+  },
+  {
+    "view": "importAnalysis",
+    "label": "导入分析",
+    "viewportId": "laptop",
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    },
+    "header": "绘本素材包解析确认",
+    "activeNav": "项目列表",
+    "scroll": {
+      "documentWidth": 1280,
+      "viewportWidth": 1280,
+      "documentHeight": 3810,
+      "viewportHeight": 800
+    },
+    "issueCount": 0,
+    "issues": [],
+    "screenshot": "laptop-importAnalysis.png"
+  },
+  {
+    "view": "assets",
+    "label": "项目素材",
+    "viewportId": "laptop",
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    },
+    "header": "项目素材库",
+    "activeNav": "项目素材",
+    "scroll": {
+      "documentWidth": 1280,
+      "viewportWidth": 1280,
+      "documentHeight": 1538,
+      "viewportHeight": 800
+    },
+    "issueCount": 4,
+    "issues": [
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "asset-lane",
+        "detail": "image 图片素材 首帧图和图生视频主参考图 必需 8 个文件 高度 98px，可能发生换行或密度过高"
+      },
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "asset-lane",
+        "detail": "graphic_eq 旁白音频 已绑定场景，可作为旁白和时长参考 必需 8 个文件 高度 98px，可能发生换行或密度过高"
+      },
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "asset-lane",
+        "detail": "article 脚本文本 content.json 中的旁白文本和语义来源 必需 8 条文本 高度 98px，可能发生换行或密度过高"
+      },
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "asset-lane",
+        "detail": "account_tree 一致性候选 主体、角色、风格和道具候选 约束 6 个引用 高度 98px，可能发生换行或密度过高"
+      }
+    ],
+    "screenshot": "laptop-assets.png"
+  },
+  {
+    "view": "consistency",
+    "label": "一致性资产",
+    "viewportId": "laptop",
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    },
+    "header": "项目资产与全局资产",
+    "activeNav": "一致性资产",
+    "scroll": {
+      "documentWidth": 1280,
+      "viewportWidth": 1280,
+      "documentHeight": 2160,
+      "viewportHeight": 800
+    },
+    "issueCount": 9,
+    "issues": [
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "consistency-type selected",
+        "detail": "attribution 角色 / 主体 6 个项目资产 高度 68px，可能发生换行或密度过高"
+      },
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "consistency-type ",
+        "detail": "landscape 场景 / 地点 0 个项目资产 高度 68px，可能发生换行或密度过高"
+      },
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "consistency-type ",
+        "detail": "palette 风格 1 个项目资产 高度 68px，可能发生换行或密度过高"
+      },
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "consistency-type ",
+        "detail": "category 道具 0 个项目资产 高度 68px，可能发生换行或密度过高"
+      },
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "consistency-type ",
+        "detail": "rule 约束规则 1 个项目资产 高度 68px，可能发生换行或密度过高"
+      },
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "consistency-asset-row selected",
+        "detail": "山楂树 9 个场景中出现，等待用户确认是否作为一致性资产。 角色 / 主体 候选 9 个场景 Harness 候选 高度 149px，可能发生换行或密度过高"
+      },
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "consistency-asset-row ",
+        "detail": "Hawthorn 9 个场景中出现，等待用户确认是否作为一致性资产。 角色 / 主体 候选 9 个场景 Harness 候选 高度 148px，可能发生换行或密度过高"
+      },
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "consistency-asset-row ",
+        "detail": "山楂果 9 个场景中出现，等待用户确认是否作为一致性资产。 角色 / 主体 候选 9 个场景 Harness 候选 高度 149px，可能发生换行或密度过高"
+      },
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "consistency-asset-row ",
+        "detail": "红松鼠果果 6 个场景中出现，等待用户确认是否作为一致性资产。 角色 / 主体 候选 6 个场景 Harness 候选 高度 149px，可能发生换行或密度过高"
+      }
+    ],
+    "screenshot": "laptop-consistency.png"
+  },
+  {
+    "view": "storyboard",
+    "label": "分镜脚本",
+    "viewportId": "laptop",
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    },
+    "header": "山楂树绘本视频",
+    "activeNav": "分镜脚本",
+    "scroll": {
+      "documentWidth": 1280,
+      "viewportWidth": 1280,
+      "documentHeight": 1860,
+      "viewportHeight": 800
+    },
+    "issueCount": 4,
+    "issues": [
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "scene-workflow-row active",
+        "detail": "场景 01 · 冰糖葫芦从哪里来 讲清冰糖葫芦从哪里来，并保持本页植物科普信息准确。 主体介绍 已确认 待审看 8秒 高度 86px，可能发生换行或密度过高"
+      },
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "scene-workflow-row ",
+        "detail": "场景 02 · 北方耐寒环境 讲清北方耐寒环境，并保持本页植物科普信息准确。 细节特写 已确认 待审看 8秒 高度 86px，可能发生换行或密度过高"
+      },
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "scene-workflow-row ",
+        "detail": "场景 03 · 枝条小刺与叶片结构 讲清枝条小刺与叶片结构，并保持本页植物科普信息准确。 细节特写 已确认 待审看 8秒 高度 86px，可能发生换行或密度过高"
+      },
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "scene-workflow-row ",
+        "detail": "场景 04 · 春天开花与授粉 讲清春天开花与授粉，并保持本页植物科普信息准确。 细节特写 已确认 待审看 8秒 高度 86px，可能发生换行或密度过高"
+      }
+    ],
+    "screenshot": "laptop-storyboard.png"
+  },
+  {
+    "view": "templateRules",
+    "label": "Prompt 规则",
+    "viewportId": "laptop",
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    },
+    "header": "提示词模板与分镜类型",
+    "activeNav": "Prompt 规则",
+    "scroll": {
+      "documentWidth": 1280,
+      "viewportWidth": 1280,
+      "documentHeight": 1550,
+      "viewportHeight": 800
+    },
+    "issueCount": 8,
+    "issues": [
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "template-package selected",
+        "detail": "auto_stories 绘本视频化模板 科普 + 故事双轨道 已启用 高度 92px，可能发生换行或密度过高"
+      },
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "template-package ",
+        "detail": "school 课程视频模板 课程段落、知识讲解、练习回顾 占位 高度 87px，可能发生换行或密度过高"
+      },
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "template-package ",
+        "detail": "inventory_2 商品视频模板 卖点、使用场景、对比展示 占位 高度 87px，可能发生换行或密度过高"
+      },
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "rule-type-card ",
+        "detail": "主体介绍 介绍恐龙、动物、物体或知识主体。 已启用 6-8 秒 3 个场景 高度 118px，可能发生换行或密度过高"
+      },
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "rule-type-card selected",
+        "detail": "结构观察 观察身体结构、物体细节、化石纹理等。 已启用 6-8 秒 2 个场景 高度 132px，可能发生换行或密度过高"
+      },
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "rule-type-card ",
+        "detail": "过程演示 展示一个动作、变化或科学过程。 已启用 8-10 秒 1 个场景 高度 118px，可能发生换行或密度过高"
+      },
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "rule-type-card ",
+        "detail": "对比解释 对比大小、速度、形状、位置或数量。 草稿 6-8 秒 0 个场景 高度 118px，可能发生换行或密度过高"
+      },
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "rule-type-card ",
+        "detail": "总结回顾 章节结尾或知识点回顾。 已启用 5-7 秒 1 个场景 高度 118px，可能发生换行或密度过高"
+      }
+    ],
+    "screenshot": "laptop-templateRules.png"
+  },
+  {
+    "view": "generation",
+    "label": "生成队列",
+    "viewportId": "laptop",
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    },
+    "header": "AI 视频任务",
+    "activeNav": "生成队列",
+    "scroll": {
+      "documentWidth": 1280,
+      "viewportWidth": 1280,
+      "documentHeight": 1969,
+      "viewportHeight": 800
+    },
+    "issueCount": 0,
+    "issues": [],
+    "screenshot": "laptop-generation.png"
+  },
+  {
+    "view": "review",
+    "label": "片段审看",
+    "viewportId": "laptop",
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    },
+    "header": "轻量审看决策",
+    "activeNav": "片段审看",
+    "scroll": {
+      "documentWidth": 1280,
+      "viewportWidth": 1280,
+      "documentHeight": 1753,
+      "viewportHeight": 800
+    },
+    "issueCount": 0,
+    "issues": [],
+    "screenshot": "laptop-review.png"
+  },
+  {
+    "view": "export",
+    "label": "成片导出",
+    "viewportId": "laptop",
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    },
+    "header": "渲染最终轨道视频",
+    "activeNav": "成片导出",
+    "scroll": {
+      "documentWidth": 1280,
+      "viewportWidth": 1280,
+      "documentHeight": 800,
+      "viewportHeight": 800
+    },
+    "issueCount": 0,
+    "issues": [],
+    "screenshot": "laptop-export.png"
+  },
+  {
+    "view": "settings",
+    "label": "模型设置",
+    "viewportId": "laptop",
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    },
+    "header": "模型与生成默认值",
+    "activeNav": "模型设置",
+    "scroll": {
+      "documentWidth": 1280,
+      "viewportWidth": 1280,
+      "documentHeight": 2084,
+      "viewportHeight": 800
+    },
+    "issueCount": 3,
+    "issues": [
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "model-option selected",
+        "detail": "Wan 2.7 I2V 默认图生视频模型 高度 92px，可能发生换行或密度过高"
+      },
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "model-option warning",
+        "detail": "豆包 Seedance 4.5 待核实接口地址与模型 ID 高度 92px，可能发生换行或密度过高"
+      },
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "model-option",
+        "detail": "模拟视频服务 开发测试，不消耗额度 高度 92px，可能发生换行或密度过高"
+      }
+    ],
+    "screenshot": "laptop-settings.png"
+  },
+  {
+    "view": "projects",
+    "label": "项目列表",
+    "viewportId": "mobile",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "header": "项目列表",
+    "activeNav": "项目列表",
+    "scroll": {
+      "documentWidth": 390,
+      "viewportWidth": 390,
+      "documentHeight": 1731,
+      "viewportHeight": 844
+    },
+    "issueCount": 1,
+    "issues": [
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "brand-lockup",
+        "detail": "play_arrow auto_awesome 高度 820px，可能发生换行或密度过高"
+      }
+    ],
+    "screenshot": "mobile-projects.png"
+  },
+  {
+    "view": "overview",
+    "label": "项目概览",
+    "viewportId": "mobile",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "header": "山楂树绘本视频",
+    "activeNav": "项目概览",
+    "scroll": {
+      "documentWidth": 390,
+      "viewportWidth": 390,
+      "documentHeight": 3482,
+      "viewportHeight": 844
+    },
+    "issueCount": 1,
+    "issues": [
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "brand-lockup",
+        "detail": "play_arrow auto_awesome 高度 820px，可能发生换行或密度过高"
+      }
+    ],
+    "screenshot": "mobile-overview.png"
+  },
+  {
+    "view": "importAnalysis",
+    "label": "导入分析",
+    "viewportId": "mobile",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "header": "绘本素材包解析确认",
+    "activeNav": "项目列表",
+    "scroll": {
+      "documentWidth": 390,
+      "viewportWidth": 390,
+      "documentHeight": 8450,
+      "viewportHeight": 844
+    },
+    "issueCount": 1,
+    "issues": [
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "brand-lockup",
+        "detail": "play_arrow auto_awesome 高度 820px，可能发生换行或密度过高"
+      }
+    ],
+    "screenshot": "mobile-importAnalysis.png"
+  },
+  {
+    "view": "assets",
+    "label": "项目素材",
+    "viewportId": "mobile",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "header": "项目素材库",
+    "activeNav": "项目素材",
+    "scroll": {
+      "documentWidth": 390,
+      "viewportWidth": 390,
+      "documentHeight": 3781,
+      "viewportHeight": 844
+    },
+    "issueCount": 2,
+    "issues": [
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "brand-lockup",
+        "detail": "play_arrow auto_awesome 高度 820px，可能发生换行或密度过高"
+      },
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "asset-lane",
+        "detail": "image 图片素材 首帧图和图生视频主参考图 必需 8 个文件 高度 98px，可能发生换行或密度过高"
+      }
+    ],
+    "screenshot": "mobile-assets.png"
+  },
+  {
+    "view": "consistency",
+    "label": "一致性资产",
+    "viewportId": "mobile",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "header": "项目资产与全局资产",
+    "activeNav": "一致性资产",
+    "scroll": {
+      "documentWidth": 390,
+      "viewportWidth": 390,
+      "documentHeight": 5648,
+      "viewportHeight": 844
+    },
+    "issueCount": 6,
+    "issues": [
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "brand-lockup",
+        "detail": "play_arrow auto_awesome 高度 820px，可能发生换行或密度过高"
+      },
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "consistency-type selected",
+        "detail": "attribution 角色 / 主体 6 个项目资产 高度 68px，可能发生换行或密度过高"
+      },
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "consistency-type ",
+        "detail": "landscape 场景 / 地点 0 个项目资产 高度 68px，可能发生换行或密度过高"
+      },
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "consistency-type ",
+        "detail": "palette 风格 1 个项目资产 高度 68px，可能发生换行或密度过高"
+      },
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "consistency-type ",
+        "detail": "category 道具 0 个项目资产 高度 68px，可能发生换行或密度过高"
+      },
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "consistency-type ",
+        "detail": "rule 约束规则 1 个项目资产 高度 68px，可能发生换行或密度过高"
+      }
+    ],
+    "screenshot": "mobile-consistency.png"
+  },
+  {
+    "view": "storyboard",
+    "label": "分镜脚本",
+    "viewportId": "mobile",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "header": "山楂树绘本视频",
+    "activeNav": "分镜脚本",
+    "scroll": {
+      "documentWidth": 390,
+      "viewportWidth": 390,
+      "documentHeight": 6052,
+      "viewportHeight": 844
+    },
+    "issueCount": 2,
+    "issues": [
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "brand-lockup",
+        "detail": "play_arrow auto_awesome 高度 820px，可能发生换行或密度过高"
+      },
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "scene-workflow-row active",
+        "detail": "场景 01 · 冰糖葫芦从哪里来 讲清冰糖葫芦从哪里来，并保持本页植物科普信息准确。 主体介绍 已确认 待审看 8秒 高度 272px，可能发生换行或密度过高"
+      }
+    ],
+    "screenshot": "mobile-storyboard.png"
+  },
+  {
+    "view": "templateRules",
+    "label": "Prompt 规则",
+    "viewportId": "mobile",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "header": "提示词模板与分镜类型",
+    "activeNav": "Prompt 规则",
+    "scroll": {
+      "documentWidth": 390,
+      "viewportWidth": 390,
+      "documentHeight": 3791,
+      "viewportHeight": 844
+    },
+    "issueCount": 4,
+    "issues": [
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "brand-lockup",
+        "detail": "play_arrow auto_awesome 高度 820px，可能发生换行或密度过高"
+      },
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "template-package selected",
+        "detail": "auto_stories 绘本视频化模板 科普 + 故事双轨道 已启用 高度 134px，可能发生换行或密度过高"
+      },
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "template-package ",
+        "detail": "school 课程视频模板 课程段落、知识讲解、练习回顾 占位 高度 134px，可能发生换行或密度过高"
+      },
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "template-package ",
+        "detail": "inventory_2 商品视频模板 卖点、使用场景、对比展示 占位 高度 134px，可能发生换行或密度过高"
+      }
+    ],
+    "screenshot": "mobile-templateRules.png"
+  },
+  {
+    "view": "generation",
+    "label": "生成队列",
+    "viewportId": "mobile",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "header": "AI 视频任务",
+    "activeNav": "生成队列",
+    "scroll": {
+      "documentWidth": 390,
+      "viewportWidth": 390,
+      "documentHeight": 6865,
+      "viewportHeight": 844
+    },
+    "issueCount": 1,
+    "issues": [
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "brand-lockup",
+        "detail": "play_arrow auto_awesome 高度 820px，可能发生换行或密度过高"
+      }
+    ],
+    "screenshot": "mobile-generation.png"
+  },
+  {
+    "view": "review",
+    "label": "片段审看",
+    "viewportId": "mobile",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "header": "轻量审看决策",
+    "activeNav": "片段审看",
+    "scroll": {
+      "documentWidth": 390,
+      "viewportWidth": 390,
+      "documentHeight": 3909,
+      "viewportHeight": 844
+    },
+    "issueCount": 1,
+    "issues": [
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "brand-lockup",
+        "detail": "play_arrow auto_awesome 高度 820px，可能发生换行或密度过高"
+      }
+    ],
+    "screenshot": "mobile-review.png"
+  },
+  {
+    "view": "export",
+    "label": "成片导出",
+    "viewportId": "mobile",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "header": "渲染最终轨道视频",
+    "activeNav": "成片导出",
+    "scroll": {
+      "documentWidth": 390,
+      "viewportWidth": 390,
+      "documentHeight": 1564,
+      "viewportHeight": 844
+    },
+    "issueCount": 1,
+    "issues": [
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "brand-lockup",
+        "detail": "play_arrow auto_awesome 高度 820px，可能发生换行或密度过高"
+      }
+    ],
+    "screenshot": "mobile-export.png"
+  },
+  {
+    "view": "settings",
+    "label": "模型设置",
+    "viewportId": "mobile",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "header": "模型与生成默认值",
+    "activeNav": "模型设置",
+    "scroll": {
+      "documentWidth": 390,
+      "viewportWidth": 390,
+      "documentHeight": 2958,
+      "viewportHeight": 844
+    },
+    "issueCount": 3,
+    "issues": [
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "brand-lockup",
+        "detail": "play_arrow auto_awesome 高度 820px，可能发生换行或密度过高"
+      },
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "model-option selected",
+        "detail": "Wan 2.7 I2V 默认图生视频模型 高度 92px，可能发生换行或密度过高"
+      },
+      {
+        "severity": "P2",
+        "code": "button-too-tall",
+        "selector": "model-option warning",
+        "detail": "豆包 Seedance 4.5 待核实接口地址与模型 ID 高度 92px，可能发生换行或密度过高"
+      }
+    ],
+    "screenshot": "mobile-settings.png"
+  }
+]

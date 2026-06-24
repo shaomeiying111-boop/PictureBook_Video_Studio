@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI 视频创作工作台原型</title>
+    <style>
+      .boot-fallback {
+        margin: 32px;
+        padding: 18px 20px;
+        border: 1px solid #dfe5ef;
+        border-radius: 8px;
+        color: #202124;
+        background: #fff;
+        font-family: Arial, "Helvetica Neue", sans-serif;
+        line-height: 1.6;
+      }
+      .boot-fallback strong { display: block; margin-bottom: 4px; }
+      .boot-fallback small { color: #5f6368; }
+    </style>
+    <script>
+      window.addEventListener('error', function (event) {
+        var root = document.getElementById('root');
+        if (!root) return;
+        root.innerHTML = '<div class="boot-fallback"><strong>页面脚本加载失败</strong><small>' + (event.message || '请检查浏览器控制台错误') + '</small></div>';
+      });
+      window.addEventListener('unhandledrejection', function (event) {
+        var root = document.getElementById('root');
+        if (!root) return;
+        var reason = event.reason && (event.reason.message || String(event.reason));
+        root.innerHTML = '<div class="boot-fallback"><strong>页面初始化失败</strong><small>' + (reason || '请检查浏览器控制台错误') + '</small></div>';
+      });
+    </script>
+  </head>
+  <body>
+    <div id="root">
+      <div class="boot-fallback">
+        <strong>Video Studio 正在加载</strong>
+        <small>如果这条提示长时间不消失，说明浏览器没有执行前端脚本或脚本请求失败。</small>
+      </div>
+    </div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

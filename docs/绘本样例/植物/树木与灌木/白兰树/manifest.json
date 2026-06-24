@@ -1,0 +1,25 @@
+{
+  "chineseName": "白兰树",
+  "englishName": "White Champaca",
+  "categories": [
+    "生物世界",
+    "植物",
+    "树木与灌木"
+  ],
+  "sourceType": "subject",
+  "sourceKey": "subject:1d5796fb-2c86-4746-a0be-04212f39c7c9",
+  "targetAge": "3-6岁",
+  "exportDate": "2026-06-10",
+  "contents": {
+    "science": {
+      "available": true,
+      "pageCount": 8,
+      "folder": "science_content"
+    },
+    "story": {
+      "available": true,
+      "pageCount": 9,
+      "folder": "story_content"
+    }
+  }
+}

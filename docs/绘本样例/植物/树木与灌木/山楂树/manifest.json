@@ -1,0 +1,25 @@
+{
+  "chineseName": "山楂树",
+  "englishName": "Hawthorn",
+  "categories": [
+    "生物世界",
+    "植物",
+    "树木与灌木"
+  ],
+  "sourceType": "subject",
+  "sourceKey": "subject:65acb595-7a8f-4847-b13d-2a98e6840023",
+  "targetAge": "3-6岁",
+  "exportDate": "2026-06-10",
+  "contents": {
+    "science": {
+      "available": true,
+      "pageCount": 8,
+      "folder": "science_content"
+    },
+    "story": {
+      "available": true,
+      "pageCount": 9,
+      "folder": "story_content"
+    }
+  }
+}
